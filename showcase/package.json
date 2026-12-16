@@ -118,7 +118,7 @@
     "@angular/platform-browser-dynamic": "^12.2.2",
     "@angular/platform-server": "^12.2.2",
     "@angular/router": "^12.2.2",
-    "@nationalbankbelgium/code-style": "^1.6.0",
+    "@nationalbankbelgium/code-style": "^1.12.0",
     "@nationalbankbelgium/ngx-form-errors": "^1.0.0",
     "@nationalbankbelgium/stark-core": "file:../dist/packages-dist/stark-core/nationalbankbelgium-stark-core-10.2.0-a1150ef0-1629969552.tgz",
     "@nationalbankbelgium/stark-rbac": "file:../dist/packages-dist/stark-rbac/nationalbankbelgium-stark-rbac-10.2.0-a1150ef0-1629969552.tgz",
